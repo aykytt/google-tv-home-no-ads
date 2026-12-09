@@ -1,0 +1,15 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+.kotlin/
+*.iml
+.DS_Store
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
+*.env
+HAFIZA.md
