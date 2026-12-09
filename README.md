@@ -4,7 +4,15 @@ A fast, calm home screen for Google TV and Android TV. No root, no warranty risk
 
 Built by [Aykut Yıldırım](https://www.aykutyildirim.com/tv-home-screen) for his own Philips Google TV. The story behind it is on the [blog](https://www.aykutyildirim.com/blog/tv-home-screen).
 
-> Screenshots: coming soon.
+![Home screen](docs/screenshots/home.jpg)
+
+*The author's own TV. The "Lights" and "Air" buttons come from private add-ons that are not in this repository; the city name is blurred.*
+
+| Appearance | Add a channel from your phone | Ambilight (Philips only) |
+|---|---|---|
+| ![Appearance panel](docs/screenshots/panel-appearance.jpg) | ![Add a YouTube channel](docs/screenshots/panel-channel.jpg) | ![Ambilight panel](docs/screenshots/panel-ambilight.jpg) |
+
+![Paintings screensaver](docs/screenshots/screensaver.jpg)
 
 ## What it does
 
